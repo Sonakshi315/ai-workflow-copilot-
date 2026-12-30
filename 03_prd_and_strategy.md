@@ -84,16 +84,20 @@ We can reconsider these features after validating the initial product.
 
 ## 5. AI Failure Matrix
 
-AI can make mistakes in different ways. TrustFlow should handle them differently instead of treating every recommendation as reliable.
+AI can fail in different ways, so TrustFlow should respond based on the type and impact of the failure. The goal is to make uncertainty visible and prevent unsupported decisions.
 
-| Scenario | Example | What TrustFlow should do |
-|---|---|---|
-| Low confidence / unclear input | Customer requests a refund but provides no cancellation date. | Flag missing information and send the ticket for review. |
-| Conflicting sources | Billing records show a payment, but another record shows a reversal. | Display both records and prevent automatic resolution. |
-| User overrides AI | AI rejects a refund, but the reviewer finds an earlier cancellation email. | Allow the reviewer to change the decision and record the reason. |
-| High-impact action | AI recommends a large refund or service credit. | Require explicit human approval, regardless of confidence. |
+| Scenario | UX pattern | Exact microcopy | Fallback | Feedback signal captured |
+|---|---|---|---|---|
+| **Low confidence / unclear input** | Show a warning beside the recommendation and highlight missing information. Move the ticket to the review queue. | "We couldn't verify the cancellation date. Please check the customer's account history before deciding." | Ask the reviewer to check the account history or request the missing information. Do not recommend an automatic refund. | Whether the reviewer requests more information, edits the recommendation, or overrides it. |
+| **Conflicting sources** | Display both conflicting records side by side and mark the recommendation as requiring review. | "The billing record shows a payment, but another record shows a reversal. We couldn't confirm the final payment status." | Pause the recommendation and ask the reviewer to verify the records with the billing team. | Which source the reviewer considers correct and whether the conflict is resolved. |
+| **User overrides AI** | Keep the original AI recommendation visible and open a reason field when the reviewer selects Override. | "You're changing the AI recommendation. Add a reason so this decision can be reviewed later." | Save the human decision separately from the AI recommendation. Preserve both in the audit log. | Original recommendation, final decision, override reason, reviewer and timestamp. |
+| **High-impact action** | Show a prominent approval warning and disable automatic execution, regardless of confidence score. | "This action exceeds your approval threshold. Human approval is required before proceeding." | Keep the action pending until an authorised reviewer approves or rejects it. Do not send a customer-facing promise or execute the action automatically. | Approval or rejection, reviewer identity, decision time and any policy exception. |
 
-**Additional rule:** AI-generated assumptions must never be presented as verified facts. Customer-facing responses must not promise an outcome before it has been approved.
+**Additional rules:**
+- AI-generated assumptions must never be presented as verified facts.
+- Customer-facing responses must not promise refunds, credits or other outcomes before approval.
+- Confidence scores alone must never override policy rules or mandatory human approval.
+- Every override and high-impact decision must remain traceable in the audit log.
 
 ## 6. Four-Week Execution Plan
 
