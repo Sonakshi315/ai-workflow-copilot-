@@ -27,26 +27,41 @@ These are proposed targets for the beta, not measured results.
 
 ## 4. Shadow Mode to Assisted Review Experiment
 
-**Objective:** Determine whether TrustFlow is reliable enough to show recommendations to support agents for review.
+**Objective:** Determine whether TrustFlow is reliable enough to show AI recommendations to support agents for review.
 
 ### Stage 1: Shadow Mode
+
+Run Shadow Mode for a maximum of two weeks, evaluating at least 50 representative tickets.
+
 - AI analyses tickets without showing recommendations to agents.
 - Human reviewers independently resolve the same tickets.
 - Compare AI recommendations against verified human decisions.
 - Record missing evidence, incorrect claims and policy violations.
+- Measure reviewer agreement and evidence traceability across the evaluated tickets.
+
+If 50 representative tickets are not available within two weeks, extend the evaluation rather than moving forward with insufficient evidence.
 
 ### Stage 2: Assisted Review
-Move to Assisted Review only after evaluating at least 50 representative tickets.
+
+Move to Assisted Review only after the evaluation meets all proposed ship criteria.
 
 **Proposed ship criteria:**
-- Zero unsupported high-impact actions.
-- At least 95% evidence traceability.
-- At least 90% agreement between AI recommendations and verified human decisions.
+
+- **Zero unsupported high-impact actions:** No recommendation should trigger or suggest an action that violates a mandatory approval or policy rule.
+- **At least 95% evidence traceability:** At least 95% of factual claims in AI recommendations must be traceable to identifiable source records.
+- **At least 90% reviewer agreement:** At least 90% of AI recommendations should agree with verified human decisions.
+
+These are proposed launch thresholds, not measured product results. Actual performance must be established during testing.
 
 ### Kill / Hold Criteria
-Remain in Shadow Mode if any high-impact policy violation occurs, evidence traceability falls below 95%, or reviewer agreement falls below 90%.
 
-Investigate failures, improve the workflow and repeat the evaluation before expanding access.
+Remain in Shadow Mode if:
+- Any high-impact policy violation occurs.
+- Evidence traceability falls below 95%.
+- Reviewer agreement falls below 90%.
+
+Investigate the failures, improve the workflow and repeat the evaluation before expanding access. A high confidence score alone is never sufficient to justify moving into Assisted Review.
+
 
 ## 5. Final Decision Rule
 
