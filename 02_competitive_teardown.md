@@ -163,9 +163,8 @@ Based on these exploratory tests, TrustFlow should focus on:
 - [Missing refund policy test](assets/zendesk_missing_policy.png.png)
 - [OTP knowledge test](assets/zendesk_otp_test.png.png)
 - [Conflicting registration information test](assets/zendesk_conflicting_information.png.png)
-- [Refund eligibility with missing cancellation evidence](assets/zendesk_refund_policy_test.png)
-- [Conflicting payment records test](assets/zendesk_conflicting_refund_test.png)
-
+- [Refund eligibility with missing cancellation evidence](assets/zendesk_refund_policy_test.png.png)
+- [Conflicting payment records test](assets/zendesk_conflicting_refund_test.png.png)
 ### Intercom Fin
 
 - [Refund scenario response](assets/Refund%20scenario%20response.png)
