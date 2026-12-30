@@ -22,7 +22,7 @@ TrustFlow makes AI recommendations easier to review through evidence visibility,
 
 ## Product Prototype
 
-[Open the TrustFlow Prototype](https://id-preview--a4fb2a8a-fff9-4438-b5f4-7bcff782d9d3.lovable.app/)
+[Open the TrustFlow Prototype](https://trustflow-ticket-trail.lovable.app/)
 
 ## Assignment Deliverables
 
