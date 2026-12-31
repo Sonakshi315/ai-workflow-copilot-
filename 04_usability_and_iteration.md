@@ -1,79 +1,103 @@
-
 # TrustFlow — Usability Testing & Iteration
 
 ## 1. Objective
 
-Evaluate whether first-time users can understand TrustFlow's recommendations, identify missing or conflicting evidence, make decisions and locate the audit history without unnecessary assistance.
+Evaluate whether a first-time user can navigate TrustFlow, understand AI-generated recommendations, distinguish verified evidence from missing or conflicting information, make review decisions and trace those decisions through the audit log.
 
-**Prototype:** https://trustflow-ticket-trail.lovable.app/
+**Prototype:** [https://trustflow-ticket-trail.lovable.app/](https://trustflow-ticket-trail.lovable.app/)
 
-## 2. Testing Method
+## 2. Testing Overview
 
-We will conduct moderated usability testing with two participants who have not built the prototype.
+- **Testing approach:** Usability inspection and functional walkthrough.
+- **Environment:** Public prototype.
+- **Date:** 31 December 2026.
+- **Test data:** Fictional demonstration tickets.
+- **Areas evaluated:** Onboarding, dashboard, ticket review, decision controls, audit history and settings.
 
-**Duration:** 10–15 minutes per participant.
+The evaluation followed the primary user journey and covered high-confidence, low-confidence and conflicting-information scenarios.
 
-Participants will be asked to think aloud while completing the same tasks.
+## 3. User Journey Evaluation
 
-## 3. Test Tasks
+| Journey                                  | Observation                                                                                                                | Result    |
+| ---------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- | --------- |
+| Onboarding                               | Three-step onboarding introduces the product, workflow selection and approval preferences.                                 | Completed |
+| Dashboard                                | Overview displays ticket counts, pending reviews, recent decisions and navigation.                                         | Completed |
+| High-confidence ticket (TF-4826)         | The 94% recommendation is separated from verified evidence and AI inference. A high-impact refund requires human approval. | Completed |
+| Low-confidence ticket (TF-4821)          | The 41% recommendation displays three missing information items and separates verified records from AI inference.          | Completed |
+| Conflicting-information ticket (TF-4817) | Conflicting CRM and billing records are explicitly identified.                                                             | Completed |
+| Human decision workflow                  | Approval requires evidence acknowledgment. Override requires a decision and a reason.                                      | Completed |
+| Audit history                            | Approval and override decisions appear with reviewer information, timestamps and final decisions.                          | Completed |
+| Dashboard updates                        | Ticket statuses, review queue count and recent decisions update after human decisions.                                     | Completed |
 
-1. Start from the welcome screen and reach the ticket dashboard.
-2. Open a high-confidence ticket and identify the evidence supporting its recommendation.
-3. Open a low-confidence ticket and explain what information is missing.
-4. Open a conflicting-information ticket and explain how they would resolve it.
-5. Use the review controls to approve, edit or override a recommendation.
-6. Locate the audit history and explain what decision was recorded.
+## 4. Key Findings
 
-The moderator should avoid guiding participants unless they become unable to proceed.
+### Finding 1 — Evidence-backed recommendations
 
-## 4. Measurements
+The high-confidence ticket displayed:
 
-| Metric | Measurement |
-|---|---|
-| Task completion | Completed independently / with help / not completed |
-| Time to first useful result | Actual elapsed time |
-| Evidence comprehension | Can the participant identify supporting evidence? |
-| Uncertainty comprehension | Can the participant identify missing or conflicting information? |
-| Decision confidence | Participant rating from 1–5 |
-| Navigation friction | Hesitation, misclicks and repeated navigation |
-| Critical misunderstanding | Whether the participant mistakes a recommendation for an executed action |
+- Confidence score of 94%.
+- Two verified information records.
+- One AI-generated inference.
+- A warning that a high-impact refund requires a human decision.
 
-## 5. Participant Findings
+The low-confidence ticket displayed:
 
-### Participant 1
+- Confidence score of 41%.
+- Three explicitly listed missing information items.
+- Supporting billing, usage and policy records.
+- A warning against proceeding without sufficient evidence.
 
-- Role:
-- Date:
-- Task completion:
-- Observed friction:
-- Exact participant quote:
-- Most important issue:
+**Finding:** The separation between verified evidence, AI inference and missing information makes the recommendation easier to evaluate.
 
-### Participant 2
+### Finding 2 — Conflicting information
 
-- Role:
-- Date:
-- Task completion:
-- Observed friction:
-- Exact participant quote:
-- Most important issue:
+Ticket TF-4817 displayed conflicting CRM and billing information regarding the customer's subscription plan and applicable SLA.
 
-## 6. Iteration Log
+The conflicting records were individually marked, with a warning explaining the disagreement.
 
-| Observed issue | Participant | Change made | Retest result |
-|---|---|---|---|
-| To be completed after testing | | | |
+**Finding:** The source of uncertainty is visible instead of being hidden behind a single AI recommendation.
 
-## 7. Before-and-After Evidence
+### Finding 3 — Human decisions and auditability
 
-Add screenshots of the actual interface before and after any usability-driven changes.
+Two demonstration decisions were completed:
 
-| Issue | Before | After | Retest result |
-|---|---|---|---|
-| To be completed after testing | | | |
+| Ticket  | AI confidence | Human action | Final decision                         |
+| ------- | ------------: | ------------ | -------------------------------------- |
+| TF-4826 |           94% | Approved     | Refund duplicate charge                |
+| TF-4821 |           41% | Overridden   | Request more information from customer |
 
-## 8. Testing Status
+Both decisions appeared in the audit log with reviewer information, timestamps and final decisions.
 
-Testing has not yet been conducted.
+The dashboard's pending review count also decreased from four to two.
 
-No participant feedback, usability results or improvements are claimed until the two sessions have been completed and the prototype has been retested.
+**Finding:** The workflow preserves the distinction between the original AI recommendation and the final human decision.
+
+## 5. Usability Issues Identified
+
+| Issue                                                | Location                          | Impact                                                       | Suggested improvement                                             |
+| ---------------------------------------------------- | --------------------------------- | ------------------------------------------------------------ | ----------------------------------------------------------------- |
+| Mascot overlaps the refund-limit section.            | Onboarding — Approval Preferences | Minor visual obstruction around a configuration control.     | Reposition or hide the mascot within the onboarding layout.       |
+| Reviewer column is clipped.                          | Audit Log                         | Reviewer information is difficult to read completely.        | Adjust column widths or introduce horizontal scrolling.           |
+| Intermittent error page after decision confirmation. | Approval and Override workflows   | Creates uncertainty despite successful decision persistence. | Investigate post-confirmation navigation and rendering behaviour. |
+
+## 6. Improvement Priorities
+
+| Priority | Improvement                      | Validation                                                                        |
+| -------- | -------------------------------- | --------------------------------------------------------------------------------- |
+| High     | Fix audit-log table overflow.    | Confirm full reviewer name and role are visible.                                  |
+| Medium   | Reposition onboarding mascot.    | Confirm the refund-limit dropdown is unobstructed.                                |
+| High     | Investigate post-decision error. | Repeat approval and override flows and confirm the success state remains visible. |
+
+These are proposed improvements. Implementation and retesting remain pending.
+
+## 7. Conclusion
+
+The inspection confirmed that the central TrustFlow workflow is functional in the demonstration environment.
+
+The prototype communicates AI confidence, supporting evidence, missing information and conflicting sources. It also enforces human review for high-impact actions and records approval and override decisions.
+
+The main areas requiring improvement are audit-log readability, onboarding layout and post-decision navigation stability.
+
+**Next step:** Validate these findings through moderated sessions with first-time users and retest the interface after implementing the identified improvements.
+
+**Scope limitation:** The findings represent a prototype inspection and should not be treated as statistically representative user research.
