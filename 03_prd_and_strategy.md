@@ -92,12 +92,16 @@ AI can fail in different ways, so TrustFlow should respond based on the type and
 | **Conflicting sources** | Display both conflicting records side by side and mark the recommendation as requiring review. | "The billing record shows a payment, but another record shows a reversal. We couldn't confirm the final payment status." | Pause the recommendation and ask the reviewer to verify the records with the billing team. | Which source the reviewer considers correct and whether the conflict is resolved. |
 | **User overrides AI** | Keep the original AI recommendation visible and open a reason field when the reviewer selects Override. | "You're changing the AI recommendation. Add a reason so this decision can be reviewed later." | Save the human decision separately from the AI recommendation. Preserve both in the audit log. | Original recommendation, final decision, override reason, reviewer and timestamp. |
 | **High-impact action** | Show a prominent approval warning and disable automatic execution, regardless of confidence score. | "This action exceeds your approval threshold. Human approval is required before proceeding." | Keep the action pending until an authorised reviewer approves or rejects it. Do not send a customer-facing promise or execute the action automatically. | Approval or rejection, reviewer identity, decision time and any policy exception. |
+| **Response takes longer than 8 seconds** | Show a processing state. After 8 seconds, offer the option to keep waiting or switch to manual review. | "This is taking longer than expected. You can keep waiting or continue with a manual review. No action has been taken." | Allow the reviewer to inspect the ticket and continue manually. Prevent duplicate requests and require fresh confirmation before any delayed result can trigger an action. | Response time, timeout rate, retry rate and manual fallback rate. |
+| **Required data is missing** | Highlight the unavailable fields and distinguish missing information from a negative finding. | "We couldn't find the account's cancellation date. This doesn't confirm that no cancellation was made. Please check the account history or request the record." | Ask the reviewer to retrieve the missing record. Keep the decision pending instead of guessing or filling in missing information. | Missing-field frequency, source retrieval failures, resolution path and time to obtain the data. |
 
-**Additional rules:**
+**Additional safety rules:**
 - AI-generated assumptions must never be presented as verified facts.
 - Customer-facing responses must not promise refunds, credits or other outcomes before approval.
 - Confidence scores alone must never override policy rules or mandatory human approval.
 - Every override and high-impact decision must remain traceable in the audit log.
+- A timeout must not trigger an automatic retry of an irreversible action.
+- Missing information must not be treated as proof that an event did not happen.
 
 ## 6. Four-Week Execution Plan
 
