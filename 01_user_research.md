@@ -2,26 +2,27 @@
 
 ## 1. Research Objective
 
-The objective of this research was to understand how people working in operational and customer-facing roles manage repetitive tasks, verify information, handle mistakes and decide when human intervention is necessary.
+The objective of this research was to understand how people working in operational, business-facing and people-management roles handle repetitive tasks, verify information, manage mistakes and decide when human intervention is necessary.
 
-The research was conducted to investigate the Week-3 AI Trust Cliff: why people may initially adopt AI tools but become reluctant to rely on them when outputs are incorrect, incomplete or difficult to verify.
+The research explores the Week-3 AI Trust Cliff: why people may initially adopt AI tools but become reluctant to rely on them when outputs are incorrect, incomplete, misleading or difficult to verify.
 
 **Primary product persona:** Customer Support Team Leads handling refund and escalation tickets.
 
-**Research approach:** Semi-structured interviews with people involved in business operations, post-sales assistance and team coordination.
+**Research approach:** Semi-structured interviews and written interview responses from people involved in business operations, post-sales assistance, team coordination and human resource management.
 
-**Current research status:** Two interviews completed. The findings are preliminary and directional, not representative of all customer support or operations teams.
+**Research status:** Three interview responses collected. Findings are preliminary and directional, not representative of all customer support or operations teams.
 
 ---
 
 ## 2. Participant Overview
 
-| ID  | Participant          | Role             | Organisation    | Research relevance                                                             |
-| --- | -------------------- | ---------------- | --------------- | ------------------------------------------------------------------------------ |
-| P01 | Zuber                | Founder’s Office | WarpBay         | Operations, post-sales assistance, lead generation and AI-assisted development |
-| P02 | Apeksha Kumari Patel | Co-founder       | OPM Corporation | Business operations, team coordination, approvals and AI-assisted workflows    |
+| ID  | Participant          | Role             | Organisation    | Research relevance                                                                      |
+| --- | -------------------- | ---------------- | --------------- | --------------------------------------------------------------------------------------- |
+| P01 | Zuber                | Founder’s Office | WarpBay         | Operations, post-sales assistance, lead generation and AI-assisted development          |
+| P02 | Apeksha Kumari Patel | Co-founder       | OPM Corporation | Business operations, team coordination, approvals and AI-assisted workflows             |
+| P03 | Name not recorded    | HR Manager       | Startek         | Recruitment operations, internal coordination, reporting and trust in automated systems |
 
-**Important:** Neither participant was interviewed as a confirmed Customer Support Team Lead. P01 discussed post-sales customer assistance, while P02 discussed business operations. Their experiences provide adjacent evidence relevant to the product problem, not direct validation from the primary persona.
+**Important:** None of the three participants was confirmed to be a Customer Support Team Lead. P01 discussed post-sales customer assistance, P02 discussed business operations, and P03 discussed internal HR operations. Their experiences provide adjacent evidence relevant to the product problem, rather than direct validation from the primary persona.
 
 ---
 
@@ -310,10 +311,6 @@ The confusion was particularly noticeable during the initial exploration of a ta
 
 A lack of regular stand-up meetings was also identified as a possible source of reduced team-wide awareness.
 
-**Relevant evidence:**
-
-The participant described the need for team members to take ownership of research and contribute ideas beyond what had been explicitly dictated.
-
 **Research observation:**
 
 The difficulty described was primarily related to interpreting instructions and developing an independent understanding of the assigned task. It was not described as a specific incident involving incorrect customer or financial records.
@@ -402,38 +399,146 @@ The participant was open to using AI for preliminary research and evaluation, wh
 
 ---
 
+## P03 — HR Manager, Startek
+
+### Participant background
+
+The participant works as an HR Manager at Startek. The written responses focused on recruitment operations, internal coordination, reporting, employee-related processes and the use of HR and recruitment management systems.
+
+### A. Repetitive and time-consuming tasks
+
+**Question asked:**
+
+What are the most repetitive or time-consuming tasks you handle in your HR role?
+
+**Participant response:**
+
+> As an HR Manager, some of the most time-consuming activities include monitoring recruitment performance, reviewing daily hiring reports, managing team productivity, coordinating with business stakeholders, resolving escalations and ensuring hiring targets are achieved. A significant amount of time also goes into reviewing data and preparing management updates.
+
+**Research observation:**
+
+The participant identified reporting, recruitment performance monitoring, stakeholder coordination and management updates as recurring responsibilities.
+
+### B. Manual coordination
+
+**Question asked:**
+
+Which internal processes require the most manual coordination?
+
+**Participant response:**
+
+> Recruitment operations require considerable coordination, especially candidate pipeline management, interview scheduling, feedback collection, offer approvals, joining follow-ups and coordination between recruitment teams and business stakeholders. Managing team performance and ensuring data accuracy across recruitment trackers also involve manual effort.
+
+**Research observation:**
+
+Recruitment involves multiple hand-offs and follow-ups across teams. Candidate tracking, interview scheduling, approvals and data accuracy were identified as areas requiring considerable coordination.
+
+### C. Existing software and automation
+
+**Question asked:**
+
+Does your organisation use any software, automation or AI tools to support these processes? If yes, what has your experience been like?
+
+**Participant response:**
+
+> Yes, we use different HR and recruitment management systems, reporting tools and platforms such as Oracle to manage employee and recruitment-related activities. These tools help us track performance, maintain records and generate reports. However, there is still scope for more automation, particularly in reporting, candidate screening, follow-ups and operational monitoring.
+
+**Research observation:**
+
+Existing systems support record management and reporting, but the participant identified further opportunities for automation in repetitive operational activities.
+
+**Evidence boundary:** The participant mentioned HR and recruitment management systems and Oracle. The response does not establish that the organisation currently uses AI for these processes.
+
+### D. Errors and unreliable system information
+
+**Question asked:**
+
+Have you ever encountered errors, incomplete information or unreliable recommendations from automated systems? How were they handled?
+
+**Participant response:**
+
+> Yes, there have been instances where reports contained incorrect or incomplete information, or system updates were delayed. We generally validate the data with the respective teams, cross-check it against actual records and take corrective action. For critical decisions, we never rely entirely on system-generated information without proper verification.
+
+**Research observation:**
+
+The participant described data validation and cross-checking as necessary steps when system-generated reports contain errors or delayed updates.
+
+This suggests that trust depends not only on the availability of automated information but also on the ability to verify it against reliable records.
+
+### E. Concerns about trusting AI
+
+**Question asked:**
+
+What would make you hesitant to trust an AI tool with an internal HR task or decision?
+
+**Participant response:**
+
+> My primary concerns would be data confidentiality, accuracy, transparency and the possibility of biased recommendations. HR decisions directly impact employees and business operations, so I would not want AI to make decisions without understanding the business context. Accountability and human involvement are extremely important.
+
+**Research observation:**
+
+The participant identified confidentiality, accuracy, transparency and bias as important barriers to AI adoption in HR.
+
+The potential impact of HR decisions makes context and accountability particularly important.
+
+### F. Required checks and human approval
+
+**Question asked:**
+
+If an AI tool could assist with repetitive HR work, what information, checks or human approval would you need before relying on its output?
+
+**Participant response:**
+
+> I would expect the tool to provide accurate, updated and measurable information, along with clear insights and recommendations. It should have proper data validation, access controls and audit trails. I would also want the flexibility to review and challenge its recommendations. AI can support operational activities and improve efficiency, but final decisions related to hiring, employee performance and people management should remain with the responsible manager.
+
+**Research observation:**
+
+The participant identified data validation, access controls, audit trails and the ability to challenge recommendations as requirements for trusting AI-assisted workflows.
+
+The participant explicitly preferred human ownership of consequential hiring and employee-management decisions.
+
+---
+
 # 4. Cross-Interview Findings
 
-The interviews revealed several recurring themes across different operational environments.
+The interviews revealed recurring themes across different operational environments.
 
-| Theme                  | P01 — WarpBay                                    | P02 — OPM Corporation                                  |
-| ---------------------- | ------------------------------------------------ | ------------------------------------------------------ |
-| Repetitive work        | Lead generation and outreach                     | Coordination, approvals and revisions                  |
-| Information gaps       | Frontend and backend misalignment                | Initial task misunderstanding and incomplete tracking  |
-| Verification           | Code review, staging and testing                 | Independent research and preliminary checks            |
-| AI limitations         | Integration issues and generic support responses | Hallucinations and lack of source visibility           |
-| Human intervention     | Deployment and complex after-sales support       | Public-facing approvals and sensitive client data      |
-| Automation opportunity | Outreach, CRM updates and content workflows      | CRM tracking, creative checks and preliminary research |
+| Theme                  | P01 — WarpBay                                    | P02 — OPM Corporation                                  | P03 — Startek                                             |
+| ---------------------- | ------------------------------------------------ | ------------------------------------------------------ | --------------------------------------------------------- |
+| Repetitive work        | Lead generation and outreach                     | Coordination, approvals and revisions                  | Recruitment reports, scheduling and follow-ups            |
+| Information gaps       | Frontend and backend misalignment                | Initial task misunderstanding and incomplete tracking  | Incorrect reports and delayed system updates              |
+| Verification           | Code review, staging and testing                 | Independent research and preliminary checks            | Cross-checking system data against actual records         |
+| AI limitations         | Integration issues and generic support responses | Hallucinations and lack of source visibility           | Concerns about accuracy, transparency and bias            |
+| Human intervention     | Deployment and complex after-sales support       | Public-facing approvals and sensitive client data      | Hiring and employee-related decisions                     |
+| Automation opportunity | Outreach, CRM updates and content workflows      | CRM tracking, creative checks and preliminary research | Reporting, candidate screening and operational monitoring |
 
 ## Key insights
 
 ### 1. Confidence does not guarantee correctness
 
-Both participants described reasons for independently checking AI-generated information.
+The interviews highlighted the importance of checking information before acting on it.
 
-P01 discussed integration problems in AI-assisted development. P02 explicitly described independently researching AI-generated information because of hallucinations and misinformation.
+- P01 described integration problems in AI-assisted development.
+- P02 explicitly described independently researching AI-generated information because of hallucinations and misinformation.
+- P03 described incorrect reports and delayed system updates that required validation against actual records.
+
+**Product implication:** TrustFlow should make supporting evidence and verification requirements visible rather than relying on confidence scores alone.
 
 ### 2. Human review needs to happen at meaningful decision points
 
-P01 described testing and reviewing before deployment. P02 preferred a human approval barrier before public-facing work was released.
+- P01 described testing and reviewing before deployment.
+- P02 preferred a human approval barrier before public-facing work was released.
+- P03 wanted hiring and employee-management decisions to remain with responsible managers.
 
-This supports the need for clearly defined approval boundaries rather than treating every AI recommendation as automatically actionable.
+**Product implication:** Important or consequential actions should require explicit human review before execution.
 
-### 3. Automation should improve visibility and reduce repetitive work
+### 3. Automation should reduce repetitive work without removing accountability
 
-P01 described automating outreach and CRM updates. P02 described automating client activity tracking and creative submission notifications.
+- P01 described automating outreach and CRM updates.
+- P02 described automating client activity tracking and creative submission notifications.
+- P03 identified opportunities in recruitment reporting, candidate screening, follow-ups and operational monitoring.
 
-Both discussions highlighted opportunities to reduce manual administrative work.
+**Product implication:** Automate routine assistance and administrative work while preserving human control over consequential decisions.
 
 ### 4. Context matters when handling customer interactions
 
@@ -441,13 +546,19 @@ P01 specifically discussed the limitations of template-based customer support fo
 
 This is relevant to the customer-support persona because a generic answer may not resolve every customer situation.
 
-### 5. Preliminary checks can reduce the burden on human reviewers
+**Product implication:** Unclear or context-dependent customer cases should be routed for human review.
 
-P02 described the possibility of checking creative deliverables against predefined requirements before they reached a human reviewer.
+### 5. Auditability and transparency support trust
 
-P01 described multiple checks before software deployment.
+P02 raised concerns about source visibility and misinformation. P03 specifically identified audit trails, data validation and the ability to challenge AI recommendations as important.
 
-These examples suggest that AI-assisted preliminary verification can support human review, provided the final decision remains appropriately controlled.
+**Product implication:** TrustFlow should record human decisions and make the reasoning and evidence behind recommendations accessible.
+
+### 6. Data quality is as important as the recommendation
+
+P03 described incorrect or incomplete reports and delayed system updates. P01 described mismatches between frontend and backend functionality.
+
+**Product implication:** TrustFlow should identify missing, inconsistent or outdated information before presenting a recommendation as ready for action.
 
 ---
 
@@ -455,10 +566,11 @@ These examples suggest that AI-assisted preliminary verification can support hum
 
 The following were working assumptions explored during the research. They are product-level interpretations of the conversations, not direct participant statements.
 
-| Initial working assumption                                                                 | What the interviews revealed                                                                                                                                                       | How the product direction changed                                                                                                     |
-| ------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| A final human review is sufficient to establish trust in AI-generated output.              | P01 described the need to review code and test functionality before deployment. P02 independently verifies AI-generated information because it may contain misinformation.         | TrustFlow should make evidence and verification visible throughout the workflow, rather than relying only on a final approval button. |
-| Repetitive workflows should be automated as completely as possible to maximise efficiency. | P01 emphasised human involvement in complex after-sales support and deployment. P02 wanted approval barriers for public-facing work and restrictions around sensitive client data. | TrustFlow should automate routine assistance while preserving human control over uncertain, sensitive or consequential decisions.     |
+| Initial working assumption                                                                                       | What the interviews revealed                                                                                                                                                                           | How the product direction changed                                                                                                     |
+| ---------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| A final human review is sufficient to establish trust in AI-generated output.                                    | P01 described the need to review code and test functionality before deployment. P02 independently verifies AI-generated information. P03 cross-checks system-generated reports against actual records. | TrustFlow should make evidence and verification visible throughout the workflow, rather than relying only on a final approval button. |
+| Repetitive workflows should be automated as completely as possible to maximise efficiency.                       | P01 emphasised human involvement in complex after-sales support and deployment. P02 preferred approval barriers for public-facing work. P03 wanted human ownership of consequential HR decisions.      | TrustFlow should automate routine assistance while preserving human control over uncertain, sensitive or consequential decisions.     |
+| A system-generated report or recommendation can be treated as reliable if it comes from an established platform. | P03 described incorrect reports and delayed system updates that required manual validation.                                                                                                            | TrustFlow should distinguish between available information and information that has actually been verified.                           |
 
 ---
 
@@ -478,24 +590,33 @@ The interviews informed the following product considerations:
 
 6. **Context-sensitive escalation:** Cases involving unclear information or complex customer circumstances should be routed for human review.
 
-These are product implications derived from the research, not claims that the participants explicitly requested TrustFlow.
+7. **Data validation:** Outdated, incomplete or inconsistent records should be identified before they are used to support an AI recommendation.
+
+These are product implications derived from the research, not claims that all participants explicitly requested TrustFlow.
 
 ---
 
 # 7. Research Limitations
 
-- Only two interviews have been completed and documented so far.
-- Neither participant was confirmed to be a Customer Support Team Lead.
+- Three interview responses have been collected and documented.
+- None of the three participants was confirmed to be a Customer Support Team Lead.
 - P01 provided adjacent evidence from post-sales operations and AI-assisted development.
 - P02 provided adjacent evidence from business operations and team coordination.
+- P03 provided adjacent evidence from internal HR and recruitment operations.
+- P03's responses were collected in writing; the interview duration was not recorded.
 - The findings are based on individual experiences and cannot be generalised to all B2B operations or customer support teams.
-- Interview durations were not recorded.
 - No quantitative estimates of time saved, error frequency or operational costs were established.
 - No production-level AI failure rates were measured.
+- Direct validation with customer support professionals remains necessary.
 
 **Participant identification note:** The original P01 transcript contains an interviewer question mentioning OPM, while the participant was identified by the interviewer as being from WarpBay. WarpBay is used as the participant's organisation in this document based on that identification. The original wording of the question has not been silently changed.
 
 ---
 
+# 8. Conclusion
 
-No additional interviews or findings are claimed in this document.
+The three interviews indicate that trust in AI-assisted workflows depends on more than the apparent quality or confidence of an output.
+
+Participants described the importance of verification, reliable information, contextual understanding, transparency and human accountability. They also identified repetitive operational activities where automation could reduce manual effort.
+
+These findings support TrustFlow's direction: make AI recommendations easier to inspect, identify uncertainty and missing evidence, and preserve human control over important decisions.
