@@ -2,152 +2,500 @@
 
 ## 1. Research Objective
 
-Understand how people handle repetitive operational workflows, use AI tools, verify AI-generated outputs and decide when human intervention is necessary.
+The objective of this research was to understand how people working in operational and customer-facing roles manage repetitive tasks, verify information, handle mistakes and decide when human intervention is necessary.
 
-The research focuses on AI reliability, verification, repetitive tasks and opportunities for workflow automation.
+The research was conducted to investigate the Week-3 AI Trust Cliff: why people may initially adopt AI tools but become reluctant to rely on them when outputs are incorrect, incomplete or difficult to verify.
 
-## 2. Target Persona
+**Primary product persona:** Customer Support Team Leads handling refund and escalation tickets.
 
-**Primary product persona:** Customer Support Team Leads handling refund and escalation tickets at mid-sized B2B companies.
+**Research approach:** Semi-structured interviews with people involved in business operations, post-sales assistance and team coordination.
 
-**Research participant scope:** People involved in operations, customer support, administration and other roles involving repetitive workflows.
+**Current research status:** Two interviews completed. The findings are preliminary and directional, not representative of all customer support or operations teams.
 
-The first participant works in the Founder’s Office at WarpBay. His interview provides operational insights but does not directly validate the primary Customer Support Team Lead persona.
+---
 
-## 3. Interview Evidence
+## 2. Participant Overview
 
-### Participant P01 — Zuber
+| ID  | Participant          | Role             | Organisation    | Research relevance                                                             |
+| --- | -------------------- | ---------------- | --------------- | ------------------------------------------------------------------------------ |
+| P01 | Zuber                | Founder’s Office | WarpBay         | Operations, post-sales assistance, lead generation and AI-assisted development |
+| P02 | Apeksha Kumari Patel | Co-founder       | OPM Corporation | Business operations, team coordination, approvals and AI-assisted workflows    |
 
-- **Organisation:** WarpBay
-- **Role:** Founder’s Office
-- **Interview type:** Individual interview
-- **Interview status:** Completed
+**Important:** Neither participant was interviewed as a confirmed Customer Support Team Lead. P01 discussed post-sales customer assistance, while P02 discussed business operations. Their experiences provide adjacent evidence relevant to the product problem, not direct validation from the primary persona.
+
+---
+
+# 3. Interview Findings
+
+## P01 — Founder’s Office, WarpBay
+
+### Participant background
+
+The participant described a broad role involving after-sales operations, customer training and assistance, revenue-related research, lead generation, marketing, deployment and some product development.
+
+The participant also described interacting frequently with the development, marketing and sales teams and the founder.
 
 ### A. Role and responsibilities
 
-Zuber described his responsibilities as follows:
+**Question asked:**
 
-> "So right now I'm handling so many multiple things actually. So first, main my work, the core work is related to the after sales where I handle the entire operation because the software, the event industry."
+Could you give me a brief description of your role?
 
-He also described his involvement in lead generation, marketing and development:
+**What was shared:**
 
-> "So first operation, then you can say lead generation and marketing. And then after that a little bit part of deployment."
+The participant described the role as a broad operational position supporting the founder. Responsibilities included helping customers after sales, training event organisers to use the software, identifying potential markets, researching leads, planning outreach and contributing to product development.
+
+**Relevant evidence:**
+
+> "Once you've done the sales, then you have to give them the proper training, then you have to give them proper helping hand and assistance how you can run your event using the software."
 
 ### B. Repetitive tasks
 
-When asked about repetitive tasks, he explained:
+**Question asked:**
 
-> "We have to generate so many leads. For that, it is a totally repetitive because you have to go through each and every website of the event services. They have a data. We go through, we check everything and then we create our own ICP."
+What are the most repetitive tasks you handle regularly?
 
-### C. Experience with AI-generated mistakes
+**What was shared:**
 
-Zuber described a development situation involving two developers. One worked on the backend manually, while another used Codex for the frontend.
+Lead generation and research were identified as repetitive activities. The process involved visiting event-service websites, reviewing available information, identifying suitable companies, developing an Ideal Customer Profile (ICP) and preparing outreach emails.
 
-He explained:
+**Relevant evidence:**
 
-> "So much backend with frontend because frontend was written from the Codex and backend is totally written from the manually."
+> "We have to generate so many leads."
 
-He then described what happened:
+The participant further explained that information had to be reviewed across individual event-service websites before suitable leads could be identified.
+
+### C. Use of AI tools
+
+**Question asked:**
+
+Do you use Codex?
+
+**What was shared:**
+
+The participant said Codex was used daily by developers. It was also used in product-related work, including user interface and user experience tasks.
+
+A human design review was still performed before development began. The participant specifically mentioned checking design decisions against human interaction, including visual attention and colour choices.
+
+**Relevant evidence:**
+
+> "Every day. We use every day."
+
+### D. Incorrect AI-generated output
+
+**Question asked:**
+
+Have you experienced a situation where Codex confidently completed a task but later you discovered that the output was incorrect? What exactly happened?
+
+**What was shared:**
+
+The participant described a development workflow involving two developers.
+
+A complex backend feature had been developed manually, while another developer used Codex for frontend work. The resulting frontend and backend implementations did not align. Some frontend features had no corresponding backend functionality.
+
+As a result, previously developed features stopped working as expected, and re-engineering was required.
+
+**Relevant evidence:**
 
 > "So many features that we had built started not working."
 
-And:
-
 > "So then we have to re-engineer everything."
 
-### D. Verification and human approval
-
-When asked whether AI-generated work needs to be reviewed, he said:
+The participant also emphasised the need to review the generated code:
 
 > "So you always need to review your entire code again."
 
-When discussing when an AI tool should ask for human approval, he mentioned:
+**Research observation:**
+
+AI-generated output can introduce integration problems when it is not aligned with existing system functionality. Reviewing the output itself may not be sufficient; compatibility with the surrounding system also needs to be checked.
+
+### E. When human approval is necessary
+
+**Question asked:**
+
+When should an AI coding assistant stop and ask for human approval rather than continuing independently?
+
+**What was shared:**
+
+The participant identified deployment and making an application live as situations where the AI should seek human confirmation.
+
+The participant also discussed how AI may rely on existing context or previously established patterns instead of producing fresh ideas. A clarification about whether an established pattern or a new approach was preferred was suggested.
+
+**Relevant evidence:**
 
 > "Does I make it live? Does I deploy it?"
 
-He described the team's review process:
+The participant also said:
 
-> "So it's always a three-step process before we put anything live".
+> "he was not giving me any fresh thing."
 
-He also explained why testing matters:
+**Research observation:**
 
-> "Whatever you are making alive, you have to test it so many times."
+Deployment was identified as a decision point requiring human involvement. The discussion also highlighted the importance of clarifying whether an AI tool should follow existing preferences or explore alternatives.
 
-### E. Repetitive work that could be automated
+### F. Verification before deployment
 
-Zuber described an internal marketing tool they were building:
+**Question asked:**
 
-> "So we are making our own database and then using those database to write an email."
+After getting a mistake, do you review everything it generates? What happens before deployment?
 
-He explained the intended workflow:
+**What was shared:**
 
-> "In reply he will revert back and then he will mark everything in the CRM automatically."
+The participant described reviewing the application after it reaches staging. Frontend functionality and potential bugs are checked. If issues are identified, further corrections and testing are performed.
 
-He summarised the human role in this workflow:
+The application is made live only after the participant's testing is completed.
+
+**Relevant evidence:**
+
+> "So it's always a three-step process before we put anything live"
+
+The participant explained that testing was important because software failures could affect business operations and reputation.
+
+**Research observation:**
+
+Human verification was described as a multi-stage process rather than a single approval at the end.
+
+### G. Automation opportunities
+
+**Question asked:**
+
+What is one piece you would like to automate if AI could help in your daily workflow?
+
+**What was shared:**
+
+The participant described work on a separate internal marketing tool intended to reduce manual activities across lead generation and outreach.
+
+The proposed workflow included:
+
+- Maintaining a central database of potential leads.
+- Preparing and sending outreach emails.
+- Handling replies.
+- Updating CRM records automatically.
+- Maintaining outreach reports.
+- Supporting content research and blog creation.
+
+The participant explained that people should mainly review the results and make the required decisions rather than manually update every activity.
+
+**Relevant evidence:**
 
 > "So all we just have to check it and take the right decision that we need to require."
 
-### F. Tasks that should not be fully automated
+**Research observation:**
 
-When asked what he would never delegate entirely to AI, he mentioned:
+The desired automation was focused on repetitive execution and record-keeping, while human decision-making was retained.
 
-> "Maybe a client service part where you have to interact with the client and where you have to give it to the proper support."
+**Evidence boundary:** This was described as a tool being developed, not as a fully deployed workflow.
 
-He explained why:
+### H. Impact if AI becomes unavailable
 
-> "Template can't answer those queries. That's why human intervention needed."
+**Question asked:**
 
-He also highlighted the importance of customer relationships:
+If the AI tool became unavailable for a day, which part of your work would be most affected?
 
-> "So people will have a connection with you because the more support you will provide, the more they will think we are with them."
+**What was shared:**
 
-### G. Impact of AI becoming unavailable
+The participant explained that work could still be completed without AI, but productivity would be affected.
 
-When asked what would happen if AI tools became unavailable, he explained:
+A video-production example was given: a motion graphic or tutorial video that could take three days without the AI-assisted workflow could be produced more quickly using AI tools.
+
+**Relevant evidence:**
 
 > "So basically it doesn't change anything, but it will change the deadline for you."
 
-He also said:
+**Research observation:**
 
-> "So most I think it doesn't affect anything as much, but it will affect the, it will affect our productivity."
+The participant viewed AI primarily as a productivity and turnaround-time improvement rather than something that completely replaces the underlying work.
 
-## 4. Assumptions Invalidated / Challenged
+### I. Tasks not suitable for complete automation
 
-These are preliminary interpretations of P01's interview, not conclusions about the wider market.
+**Question asked:**
 
-| Initial assumption | Evidence from the interview | Possible impact on TrustFlow |
-|---|---|---|
-| Checking whether AI output is correct is enough. | Zuber described frontend and backend work that did not function together after AI-assisted development. | The product should make supporting records, missing information and conflicts visible. |
-| Repetitive customer interactions can be fully automated. | Zuber said, "Template can't answer those queries. That's why human intervention needed." | Human involvement should remain central to sensitive customer-support decisions. |
+What is one type of task you would never delegate entirely to AI, even if the tool became highly accurate?
 
-## 5. Preliminary Key Findings
+**What was shared:**
 
-The following are research interpretations based on P01's responses:
+The participant identified client service and after-sales support as areas where human involvement remained important.
 
-1. AI-assisted work can still require substantial human verification.
-2. Outputs can fail when they do not fit existing systems or requirements.
-3. Repetitive operational work creates opportunities for automation.
-4. Customer support may require human judgement beyond standard templates.
-5. AI should support decision-making without removing human accountability.
+The participant explained that customer queries can be highly specific and may involve technical issues or emotional frustration. Generic chatbot templates may not adequately address such situations.
 
-These findings are preliminary and based on one participant.
+**Relevant evidence:**
 
-## 6. Research Limitations and Next Steps
+> "Template can't answer those queries. That's why human intervention needed."
 
-Only one interview has been completed and documented.
+**Research observation:**
 
-P01 works in the Founder’s Office at WarpBay. He is not confirmed to be a Customer Support Team Lead, so his responses should be treated as adjacent operational evidence.
+The need for human intervention was connected not only to accuracy but also to the contextual and interpersonal nature of customer support.
 
-| Participant | Role | Status |
-|---|---|---|
-| P01 | Founder’s Office, WarpBay | Interview completed |
-| P02 | Pending | Not interviewed |
-| P03 | Pending | Not interviewed |
+### J. Additional observations about AI tools
 
-**Next steps:**
-- Interview two additional people involved in customer support or operational workflows.
-- Understand how they handle refunds, escalations and customer complaints.
-- Validate whether the verification problems identified in P01's interview also occur in their workflows.
-- Revisit the preliminary assumptions after collecting additional evidence.
+**Question asked:**
 
-The current findings are directional and should not be treated as representative of the wider market.
+Is there anything about working with AI tools like Codex that people generally overlook?
+
+**What was shared:**
+
+The participant discussed using dedicated projects for more context-specific outputs and suggested exploring APIs and lower-cost alternatives before committing to paid plans.
+
+The participant also emphasised understanding the available tools and choosing an approach based on actual usage.
+
+**Research observation:**
+
+The participant's comments highlighted the importance of cost awareness, tool configuration and understanding the available capabilities.
+
+---
+
+## P02 — Co-founder, OPM Corporation
+
+### Participant background
+
+The participant is a co-founder involved in business operations across multiple areas, including technology and marketing.
+
+The discussion covered team coordination, creative approvals, onboarding, client outreach tracking, AI-assisted workflows and the handling of business information.
+
+### A. Repetitive operational tasks
+
+**Question asked:**
+
+As a co-founder, what are the most repetitive operational tasks that you or your team handle regularly?
+
+**What was shared:**
+
+The participant identified coordination and approvals as recurring activities.
+
+These included reviewing creative work, providing feedback, approving deliverables and requesting further revisions. Team onboarding was also identified as an ongoing activity.
+
+**Relevant evidence:**
+
+> "So repetitive task I would be like coordinating and approvals."
+
+**Research observation:**
+
+Repeated review and approval activities form part of the participant's regular operational responsibilities.
+
+### B. Communication gaps across teams
+
+**Question asked:**
+
+When a task involves multiple people or departments, where do you usually see delays or communication gaps?
+
+**What was shared:**
+
+Communication gaps were described as more common when team members were new to their responsibilities.
+
+Even when documentation and initial instructions were provided, some confusion remained until the assigned work was actually executed.
+
+The participant also mentioned that fewer project stand-up meetings could result in less shared understanding of ongoing work.
+
+Another concern was that research tasks were sometimes approached only according to the instructions provided, rather than through independent exploration and additional ideas.
+
+**Relevant evidence:**
+
+> "Even if I brief them, even if I give them a documentation, it is still, you know, kind of like a level of confusion that they have until they personally execute that particular thing that I'm assigning them."
+
+**Research observation:**
+
+Written instructions alone may not be sufficient for effective onboarding. Practical execution, feedback and regular communication were also considered important.
+
+### C. Incomplete information and operational confusion
+
+**Question asked:**
+
+Can you describe a recent situation where incomplete or incorrect information caused a delay or confusion?
+
+**What was shared:**
+
+The participant described situations in which assigned work was misunderstood even after a briefing or documentation had been provided.
+
+The confusion was particularly noticeable during the initial exploration of a task. Better understanding was developed after the work had been independently attempted and feedback had been given.
+
+A lack of regular stand-up meetings was also identified as a possible source of reduced team-wide awareness.
+
+**Relevant evidence:**
+
+The participant described the need for team members to take ownership of research and contribute ideas beyond what had been explicitly dictated.
+
+**Research observation:**
+
+The difficulty described was primarily related to interpreting instructions and developing an independent understanding of the assigned task. It was not described as a specific incident involving incorrect customer or financial records.
+
+### D. Existing automation opportunities
+
+**Question asked:**
+
+Does your team currently use AI tools or automation for operational tasks? What has your experience been?
+
+**What was shared:**
+
+The participant described several areas where automation could reduce manual tracking.
+
+One example involved client outreach. Team members may contact multiple clients but fail to update the CRM consistently.
+
+The participant suggested connecting communication activities with the relevant platform so that outreach and follow-ups could be tracked automatically.
+
+Another example involved creative approvals. Once a creative was completed, its link could automatically be sent to a shared sheet or platform, with a notification informing the reviewer that it was ready for approval.
+
+The participant also described the possibility of automatically checking creative work against predefined requirements before it reached the reviewer.
+
+**Research observation:**
+
+The opportunities identified involved reducing manual record-keeping, improving workflow visibility and performing preliminary checks before human review.
+
+### E. Trust in AI-generated information
+
+**Question asked:**
+
+If an AI tool gives a confident answer but does not show where the information came from, would you trust it? What would you need to see before relying on it?
+
+**What was shared:**
+
+The participant said that AI-generated information would be independently researched before being trusted.
+
+The possibility of hallucinations and misinformation was specifically mentioned.
+
+**Relevant evidence:**
+
+> "I wouldn't trust it entirely because it does hallucinate, it does give misinformation."
+
+**Research observation:**
+
+A confident answer alone was not considered sufficient. Independent verification was performed before relying on AI-generated information.
+
+### F. Decisions requiring human approval
+
+**Question asked:**
+
+Which business decisions would you never allow an AI system to make independently without human approval?
+
+**What was shared:**
+
+The participant identified public-facing creative work and website or UI/UX changes as areas where a human approval barrier should remain.
+
+The participant also raised concerns about sharing complete client datasets with AI tools.
+
+The concern was related to the handling and potential exposure of confidential client information.
+
+**Relevant evidence:**
+
+> "I would have a barrier before it is there."
+
+**Research observation:**
+
+Human approval was considered necessary before public-facing work was released. Restrictions on sensitive client information were also identified as important.
+
+### G. Opportunities to improve operational workflows
+
+**Question asked:**
+
+If you could automate or improve one operational process at OPM without compromising accuracy or control, which process would you choose?
+
+**What was shared:**
+
+The participant identified primary research as one area where AI could help reduce manual effort.
+
+However, human involvement was preferred for secondary research, including reviewing business articles and interpreting information.
+
+Another opportunity involved using AI to assess creative content from a potential customer's perspective and provide preliminary feedback or ratings.
+
+**Research observation:**
+
+The participant was open to using AI for preliminary research and evaluation, while retaining human involvement in interpreting information and reviewing important outputs.
+
+---
+
+# 4. Cross-Interview Findings
+
+The interviews revealed several recurring themes across different operational environments.
+
+| Theme                  | P01 — WarpBay                                    | P02 — OPM Corporation                                  |
+| ---------------------- | ------------------------------------------------ | ------------------------------------------------------ |
+| Repetitive work        | Lead generation and outreach                     | Coordination, approvals and revisions                  |
+| Information gaps       | Frontend and backend misalignment                | Initial task misunderstanding and incomplete tracking  |
+| Verification           | Code review, staging and testing                 | Independent research and preliminary checks            |
+| AI limitations         | Integration issues and generic support responses | Hallucinations and lack of source visibility           |
+| Human intervention     | Deployment and complex after-sales support       | Public-facing approvals and sensitive client data      |
+| Automation opportunity | Outreach, CRM updates and content workflows      | CRM tracking, creative checks and preliminary research |
+
+## Key insights
+
+### 1. Confidence does not guarantee correctness
+
+Both participants described reasons for independently checking AI-generated information.
+
+P01 discussed integration problems in AI-assisted development. P02 explicitly described independently researching AI-generated information because of hallucinations and misinformation.
+
+### 2. Human review needs to happen at meaningful decision points
+
+P01 described testing and reviewing before deployment. P02 preferred a human approval barrier before public-facing work was released.
+
+This supports the need for clearly defined approval boundaries rather than treating every AI recommendation as automatically actionable.
+
+### 3. Automation should improve visibility and reduce repetitive work
+
+P01 described automating outreach and CRM updates. P02 described automating client activity tracking and creative submission notifications.
+
+Both discussions highlighted opportunities to reduce manual administrative work.
+
+### 4. Context matters when handling customer interactions
+
+P01 specifically discussed the limitations of template-based customer support for technical, specific or emotionally sensitive queries.
+
+This is relevant to the customer-support persona because a generic answer may not resolve every customer situation.
+
+### 5. Preliminary checks can reduce the burden on human reviewers
+
+P02 described the possibility of checking creative deliverables against predefined requirements before they reached a human reviewer.
+
+P01 described multiple checks before software deployment.
+
+These examples suggest that AI-assisted preliminary verification can support human review, provided the final decision remains appropriately controlled.
+
+---
+
+# 5. Assumptions Invalidated
+
+The following were working assumptions explored during the research. They are product-level interpretations of the conversations, not direct participant statements.
+
+| Initial working assumption                                                                 | What the interviews revealed                                                                                                                                                       | How the product direction changed                                                                                                     |
+| ------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| A final human review is sufficient to establish trust in AI-generated output.              | P01 described the need to review code and test functionality before deployment. P02 independently verifies AI-generated information because it may contain misinformation.         | TrustFlow should make evidence and verification visible throughout the workflow, rather than relying only on a final approval button. |
+| Repetitive workflows should be automated as completely as possible to maximise efficiency. | P01 emphasised human involvement in complex after-sales support and deployment. P02 wanted approval barriers for public-facing work and restrictions around sensitive client data. | TrustFlow should automate routine assistance while preserving human control over uncertain, sensitive or consequential decisions.     |
+
+---
+
+# 6. Implications for TrustFlow
+
+The interviews informed the following product considerations:
+
+1. **Evidence visibility:** Recommendations should show the information and sources supporting them so that users can verify the basis of an AI response.
+
+2. **Explicit uncertainty:** Missing information and conflicting evidence should be clearly identified rather than hidden behind a confident recommendation.
+
+3. **Human approval boundaries:** Important actions should require explicit human review before execution.
+
+4. **Auditability:** Human corrections, approvals and overrides should be recorded so that decisions can be traced.
+
+5. **Reduced manual checking:** Routine preliminary checks should be automated where appropriate, without removing human accountability.
+
+6. **Context-sensitive escalation:** Cases involving unclear information or complex customer circumstances should be routed for human review.
+
+These are product implications derived from the research, not claims that the participants explicitly requested TrustFlow.
+
+---
+
+# 7. Research Limitations
+
+- Only two interviews have been completed and documented so far.
+- Neither participant was confirmed to be a Customer Support Team Lead.
+- P01 provided adjacent evidence from post-sales operations and AI-assisted development.
+- P02 provided adjacent evidence from business operations and team coordination.
+- The findings are based on individual experiences and cannot be generalised to all B2B operations or customer support teams.
+- Interview durations were not recorded.
+- No quantitative estimates of time saved, error frequency or operational costs were established.
+- No production-level AI failure rates were measured.
+
+**Participant identification note:** The original P01 transcript contains an interviewer question mentioning OPM, while the participant was identified by the interviewer as being from WarpBay. WarpBay is used as the participant's organisation in this document based on that identification. The original wording of the question has not been silently changed.
+
+---
+
+
+No additional interviews or findings are claimed in this document.
