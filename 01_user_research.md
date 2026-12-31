@@ -20,7 +20,7 @@ The research explores the Week-3 AI Trust Cliff: why people may initially adopt 
 | --- | -------------------- | ---------------- | --------------- | --------------------------------------------------------------------------------------- |
 | P01 | Zuber                | Founder’s Office | WarpBay         | Operations, post-sales assistance, lead generation and AI-assisted development          |
 | P02 | Apeksha Kumari Patel | Co-founder       | OPM Corporation | Business operations, team coordination, approvals and AI-assisted workflows             |
-| P03 | Name not recorded    | HR Manager       | Startek         | Recruitment operations, internal coordination, reporting and trust in automated systems |
+| P03 | Jyothiranjan Barik    | HR Manager       | Startek         | Recruitment operations, internal coordination, reporting and trust in automated systems |
 
 **Important:** None of the three participants was confirmed to be a Customer Support Team Lead. P01 discussed post-sales customer assistance, P02 discussed business operations, and P03 discussed internal HR operations. Their experiences provide adjacent evidence relevant to the product problem, rather than direct validation from the primary persona.
 
