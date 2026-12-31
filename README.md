@@ -31,6 +31,7 @@ TrustFlow makes AI recommendations easier to review through evidence visibility,
 | A | [User Research](01_user_research.md) |
 | B | [Competitive Teardown](02_competitive_teardown.md) |
 | C | [PRD and Product Strategy](03_prd_and_strategy.md) |
+| D | [Usability Inspection and Iteration](04_usability_and_iteration.md) |
 | E | [Metrics and Experiment](05_metrics_and_experiment.md) |
 
 ## Screenshots
