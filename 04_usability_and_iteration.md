@@ -10,7 +10,7 @@ Evaluate whether a first-time user can navigate TrustFlow, understand AI-generat
 
 - **Testing approach:** Usability inspection and functional walkthrough.
 - **Environment:** Public prototype.
-- **Date:** 31 December 2026.
+- **Date:** 30 December 2026.
 - **Test data:** Fictional demonstration tickets.
 - **Areas evaluated:** Onboarding, dashboard, ticket review, decision controls, audit history and settings.
 
